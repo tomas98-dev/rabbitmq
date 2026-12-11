@@ -1,0 +1,20 @@
+# Informe y material de la entrega (va a la plataforma, no al repo)
+informe/
+README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Entornos y secretos
+.env
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
